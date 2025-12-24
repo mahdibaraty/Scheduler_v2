@@ -1,0 +1,28 @@
+/* ابعاد کلی مودال مثل Confirm ویندوز */
+.win-confirm-dialog {
+  max-width: 320px !important;
+}
+
+.win-confirm-content {
+  border-radius: 0px !important;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 14px;
+  padding: 10px;
+}
+
+/* متن */
+.win-confirm-content p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+/* دکمه‌ها */
+.win-btn {
+  min-width: 70px;
+  height: 28px;
+  padding: 0;
+  font-size: 13px;
+  font-family: "Segoe UI", sans-serif;
+  border-radius: 2px !important;
+}

@@ -1,0 +1,65 @@
+.accordion-button {
+  background-color: #fff !important;
+  color: #333;
+  font-weight: 500;
+  font-size: 1rem;
+  border: none;
+  box-shadow: none;
+  text-align: right;
+  position: relative;
+}
+
+.accordion-button::after {
+  display: none !important;
+}
+
+.accordion-button::before {
+  content: "+";
+  font-size: 1.2rem;
+  color: #0d6efd;
+  margin-left: 0.5rem;
+}
+
+.accordion-button:not(.collapsed)::before {
+  content: "−";
+}
+
+.accordion-button:focus {
+  box-shadow: none !important;
+  outline: none !important;
+}
+
+.accordion-item {
+  border: 1px solid #dee2e6;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  overflow: hidden;
+  background-color: #fff;
+}
+
+.accordion-body {
+  background-color: #fff !important;
+  padding: 1rem;
+  text-align: right;
+}
+
+.class-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.class-tag {
+  background-color: #f1f3f5;
+  padding: 6px 12px;
+  border-radius: 10px;
+  font-size: 0.9rem;
+  color: #333;
+  border: 1px solid #dee2e6;
+  padding: auto;
+  margin: auto;
+}
+
+.custom-modal  {
+  width: 600px;
+}
